@@ -1,154 +1,678 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#F2F5F7">
+<meta name="description" content="Portfolio of Durga Pavan Kalyan, Senior AI/ML Engineer with 9 years of experience in Generative AI, Machine Learning, RAG and MLOps.">
 <title>Durga Pavan Kalyan | Sr. AI/ML Engineer</title>
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&display=swap" rel="stylesheet">
+
 <style>
-:root{--bg:#F2F5F7;--surface:#FFFFFF;--ink:#14222E;--muted:#4E6272;--line:#CFDAE1;--accent:#0E6B73;--accent-soft:#D6EAEC;--mark:#E0A33B;
-box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
-html{scroll-padding-top:env(safe-area-inset-top,0px)}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0F1A22;--surface:#16252F;--ink:#E7EEF2;--muted:#9DB0BD;--line:#2A3D4A;--accent:#5CC4CC;--accent-soft:#183840;--mark:#E8B352;color-scheme:dark}}
-:root[data-theme="dark"]{--bg:#0F1A22;--surface:#16252F;--ink:#E7EEF2;--muted:#9DB0BD;--line:#2A3D4A;--accent:#5CC4CC;--accent-soft:#183840;--mark:#E8B352;color-scheme:dark}
-*{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:"Schibsted Grotesk",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.6;font-size:17px}
-a{color:var(--accent)}
-a:focus-visible,button:focus-visible{outline:3px solid var(--mark);outline-offset:3px}
-.wrap{max-width:960px;margin:0 auto;padding:0 24px}
-header.hero{padding:72px 0 48px}
-h1{font-size:clamp(2.6rem,8vw,5rem);line-height:1;letter-spacing:-.03em;font-weight:800;margin:0 0 20px}
-.role{font-size:1.25rem;color:var(--muted);max-width:34em;margin:0 0 28px}
-.links{display:flex;flex-wrap:wrap;gap:12px}
-.btn{display:inline-block;padding:11px 20px;border-radius:8px;font-weight:700;text-decoration:none;border:2px solid var(--accent)}
-.btn.primary{background:var(--accent);color:var(--bg)}
-.btn.ghost{color:var(--accent)}
-.flow{margin-top:48px;display:flex;align-items:stretch;gap:0;overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:var(--surface)}
-.flow div{flex:1 0 130px;padding:16px 18px;border-right:1px solid var(--line);font-size:.92rem;color:var(--muted)}
-.flow div:last-child{border-right:0}
-.flow b{display:block;color:var(--ink);font-size:1rem;margin-bottom:2px}
-.flow div.on{background:var(--accent-soft)}
-.flow-cap{font-size:.9rem;color:var(--muted);margin:10px 0 0}
-section{padding:48px 0;border-top:1px solid var(--line)}
-h2{font-size:1.7rem;letter-spacing:-.02em;margin:0 0 24px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
-.card{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:22px}
-.card h3{margin:0 0 8px;font-size:1.15rem}
-.card p{margin:0 0 14px;color:var(--muted);font-size:.98rem}
-.tags{display:flex;flex-wrap:wrap;gap:6px;margin:0;padding:0;list-style:none}
-.tags li{font-size:.82rem;padding:3px 10px;border-radius:99px;background:var(--accent-soft);color:var(--ink)}
-.status{font-size:.85rem;font-weight:700;color:var(--ink);margin-bottom:10px}
-.status::before{content:"";display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--mark);margin-right:8px}
-.job{display:grid;grid-template-columns:170px 1fr;gap:8px 28px;padding:20px 0;border-bottom:1px solid var(--line)}
-.job:last-child{border-bottom:0}
-.when{color:var(--muted);font-size:.95rem}
-.job h3{margin:0 0 4px;font-size:1.1rem}
-.job p{margin:0;color:var(--muted)}
-dl{margin:0;display:grid;grid-template-columns:200px 1fr;gap:14px 28px}
-dt{font-weight:700}
-dd{margin:0;color:var(--muted)}
-footer{padding:48px 0 64px;border-top:1px solid var(--line);color:var(--muted)}
-footer .links{margin-top:16px}
-@media (max-width:640px){.job,dl{grid-template-columns:1fr}.job{gap:2px}dt{margin-top:8px}header.hero{padding-top:48px}}
+:root{
+--bg:#F2F5F7;
+--surface:#FFFFFF;
+--ink:#14222E;
+--muted:#4E6272;
+--line:#CFDAE1;
+--accent:#0E6B73;
+--accent-soft:#D6EAEC;
+--mark:#E0A33B;
+
+--success:#167A45;
+--success-bg:#E3F5E9;
+--success-border:#B8E5C8;
+
+box-sizing:border-box;
+padding-top:env(safe-area-inset-top,0px);
+padding-bottom:env(safe-area-inset-bottom,0px);
+color-scheme:light;
+}
+
+html{
+scroll-behavior:smooth;
+scroll-padding-top:env(safe-area-inset-top,0px);
+}
+
+@media(prefers-color-scheme:dark){
+:root:not([data-theme="light"]){
+--bg:#0F1A22;
+--surface:#16252F;
+--ink:#E7EEF2;
+--muted:#9DB0BD;
+--line:#2A3D4A;
+--accent:#5CC4CC;
+--accent-soft:#183840;
+--mark:#E8B352;
+--success:#72D69A;
+--success-bg:#183D2C;
+--success-border:#285D40;
+color-scheme:dark;
+}
+}
+
+:root[data-theme="dark"]{
+--bg:#0F1A22;
+--surface:#16252F;
+--ink:#E7EEF2;
+--muted:#9DB0BD;
+--line:#2A3D4A;
+--accent:#5CC4CC;
+--accent-soft:#183840;
+--mark:#E8B352;
+--success:#72D69A;
+--success-bg:#183D2C;
+--success-border:#285D40;
+color-scheme:dark;
+}
+
+*{
+box-sizing:border-box;
+}
+
+body{
+margin:0;
+background:var(--bg);
+color:var(--ink);
+font-family:"Schibsted Grotesk",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+line-height:1.6;
+font-size:17px;
+}
+
+a{
+color:var(--accent);
+}
+
+a:focus-visible,
+button:focus-visible{
+outline:3px solid var(--mark);
+outline-offset:3px;
+}
+
+.wrap{
+max-width:960px;
+margin:0 auto;
+padding:0 24px;
+}
+
+header.hero{
+padding:72px 0 48px;
+}
+
+h1{
+font-size:clamp(2.6rem,8vw,5rem);
+line-height:1;
+letter-spacing:-.03em;
+font-weight:800;
+margin:0 0 20px;
+}
+
+.role{
+font-size:1.25rem;
+color:var(--muted);
+max-width:34em;
+margin:0 0 28px;
+}
+
+.links{
+display:flex;
+flex-wrap:wrap;
+gap:12px;
+}
+
+.btn{
+display:inline-block;
+padding:11px 20px;
+border-radius:8px;
+font-weight:700;
+text-decoration:none;
+border:2px solid var(--accent);
+transition:background .2s ease,color .2s ease,transform .2s ease;
+}
+
+.btn:hover{
+transform:translateY(-2px);
+}
+
+.btn.primary{
+background:var(--accent);
+color:#FFFFFF;
+}
+
+.btn.ghost{
+color:var(--accent);
+}
+
+.btn.ghost:hover{
+background:var(--accent-soft);
+}
+
+.flow{
+margin-top:48px;
+display:flex;
+align-items:stretch;
+gap:0;
+overflow-x:auto;
+border:1px solid var(--line);
+border-radius:10px;
+background:var(--surface);
+}
+
+.flow div{
+flex:1 0 130px;
+padding:16px 18px;
+border-right:1px solid var(--line);
+font-size:.92rem;
+color:var(--muted);
+}
+
+.flow div:last-child{
+border-right:0;
+}
+
+.flow b{
+display:block;
+color:var(--ink);
+font-size:1rem;
+margin-bottom:2px;
+}
+
+.flow div.on{
+background:var(--accent-soft);
+}
+
+.flow-cap{
+font-size:.9rem;
+color:var(--muted);
+margin:10px 0 0;
+}
+
+section{
+padding:48px 0;
+border-top:1px solid var(--line);
+}
+
+h2{
+font-size:1.7rem;
+letter-spacing:-.02em;
+margin:0 0 24px;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:20px;
+}
+
+.card{
+background:var(--surface);
+border:1px solid var(--line);
+border-radius:10px;
+padding:22px;
+transition:transform .2s ease,box-shadow .2s ease;
+}
+
+.card:hover{
+transform:translateY(-3px);
+box-shadow:0 8px 24px rgba(20,34,46,.07);
+}
+
+.card h3{
+margin:0 0 8px;
+font-size:1.15rem;
+}
+
+.card p{
+margin:0 0 14px;
+color:var(--muted);
+font-size:.98rem;
+}
+
+/* GREEN COMPLETED STATUS BADGE */
+
+.status{
+display:inline-flex;
+align-items:center;
+gap:8px;
+width:fit-content;
+padding:5px 12px;
+border-radius:20px;
+font-size:.82rem;
+font-weight:700;
+color:var(--success);
+background:var(--success-bg);
+border:1px solid var(--success-border);
+margin-bottom:14px;
+}
+
+.status::before{
+content:"";
+display:inline-block;
+width:8px;
+height:8px;
+border-radius:50%;
+background:#22A45A;
+flex-shrink:0;
+}
+
+@media(prefers-color-scheme:dark){
+.status::before{
+background:#72D69A;
+}
+}
+
+:root[data-theme="dark"] .status::before{
+background:#72D69A;
+}
+
+.tags{
+display:flex;
+flex-wrap:wrap;
+gap:6px;
+margin:0;
+padding:0;
+list-style:none;
+}
+
+.tags li{
+font-size:.82rem;
+padding:3px 10px;
+border-radius:99px;
+background:var(--accent-soft);
+color:var(--ink);
+}
+
+.job{
+display:grid;
+grid-template-columns:170px 1fr;
+gap:8px 28px;
+padding:20px 0;
+border-bottom:1px solid var(--line);
+}
+
+.job:last-child{
+border-bottom:0;
+}
+
+.when{
+color:var(--muted);
+font-size:.95rem;
+}
+
+.job h3{
+margin:0 0 4px;
+font-size:1.1rem;
+}
+
+.job p{
+margin:0;
+color:var(--muted);
+}
+
+dl{
+margin:0;
+display:grid;
+grid-template-columns:200px 1fr;
+gap:14px 28px;
+}
+
+dt{
+font-weight:700;
+}
+
+dd{
+margin:0;
+color:var(--muted);
+}
+
+footer{
+padding:48px 0 64px;
+border-top:1px solid var(--line);
+color:var(--muted);
+}
+
+footer .links{
+margin-top:16px;
+}
+
+@media(max-width:640px){
+.wrap{
+padding:0 18px;
+}
+
+.job,dl{
+grid-template-columns:1fr;
+}
+
+.job{
+gap:2px;
+}
+
+dt{
+margin-top:8px;
+}
+
+header.hero{
+padding-top:48px;
+}
+
+section{
+padding:38px 0;
+}
+
+h1{
+font-size:clamp(2.5rem,12vw,4rem);
+}
+
+.flow{
+margin-top:35px;
+}
+
+.btn{
+font-size:.9rem;
+padding:10px 14px;
+}
+}
+
+@media(prefers-reduced-motion:reduce){
+html{
+scroll-behavior:auto;
+}
+
+*,*::before,*::after{
+transition:none!important;
+}
+}
 </style>
 </head>
+
 <body>
+
 <div class="wrap">
+
 <header class="hero">
+
 <h1>Durga Pavan Kalyan</h1>
-<p class="role">Senior AI/ML engineer with 9 years of experience building generative AI, machine learning, and MLOps systems that run in production.</p>
+
+<p class="role">
+Senior AI/ML engineer with 9 years of experience building generative AI, machine learning, and MLOps systems that run in production.
+</p>
+
 <div class="links">
 <a class="btn primary" href="#projects">See projects</a>
-<a class="btn ghost" href="https://github.com/DurgapavanK" rel="noopener">GitHub</a>
-<a class="btn ghost" href="mailto:pavandurga.dev9@gmail.com">pavandurga.dev9@gmail.com</a>
+<a class="btn ghost" href="https://github.com/DurgapavanK" target="_blank" rel="noopener noreferrer">GitHub</a>
+<a class="btn ghost" href="mailto:pavandurga.dev9@gmail.com">Email me</a>
 </div>
+
 <div class="flow" role="img" aria-label="Typical GenAI system: ingest, embed, retrieve, generate, evaluate and monitor">
-<div><b>Ingest</b>Documents, APIs, streams</div>
-<div><b>Embed</b>Vector search</div>
-<div><b>Retrieve</b>Context-aware lookup</div>
-<div><b>Generate</b>LLMs with guardrails</div>
-<div class="on"><b>Evaluate</b>Quality, drift, governance</div>
+
+<div>
+<b>Ingest</b>
+Documents, APIs, streams
 </div>
-<p class="flow-cap">The shape of most systems I build. The last step is where I spend the most care.</p>
+
+<div>
+<b>Embed</b>
+Vector search
+</div>
+
+<div>
+<b>Retrieve</b>
+Context-aware lookup
+</div>
+
+<div>
+<b>Generate</b>
+LLMs with guardrails
+</div>
+
+<div class="on">
+<b>Evaluate</b>
+Quality, drift, governance
+</div>
+
+</div>
+
+<p class="flow-cap">
+The shape of most systems I build. The last step is where I spend the most care.
+</p>
+
 </header>
 
 <section id="about">
+
 <h2>About me</h2>
-<p style="max-width:40em;margin:0 0 14px">I’m Durga Pavan Kalyan, a senior AI/ML engineer with nine years of experience taking machine learning from idea to production. I started in data science, working on forecasting, segmentation, and big data pipelines. Since then I’ve moved into deep learning, NLP, and generative AI.</p>
-<p style="max-width:40em;margin:0 0 14px">Today I build LLM and RAG applications, serve models through APIs, and set up the MLOps, evaluation, and governance that keep them reliable. I enjoy working with business and engineering teams to turn a loose problem into something people use every day.</p>
-<p style="max-width:40em;margin:0">Outside work I’m building open projects, which you can see below and on my <a href="https://github.com/DurgapavanK" rel="noopener">GitHub</a>.</p>
+
+<p style="max-width:40em;margin:0 0 14px">
+I’m Durga Pavan Kalyan, a senior AI/ML engineer with nine years of experience taking machine learning from idea to production. I started in data science, working on forecasting, segmentation, and big data pipelines. Since then I’ve moved into deep learning, NLP, and generative AI.
+</p>
+
+<p style="max-width:40em;margin:0 0 14px">
+Today I build LLM and RAG applications, serve models through APIs, and set up the MLOps, evaluation, and governance that keep them reliable. I enjoy working with business and engineering teams to turn a loose problem into something people use every day.
+</p>
+
+<p style="max-width:40em;margin:0">
+Outside work I’m building open projects, which you can see below and on my
+<a href="https://github.com/DurgapavanK" target="_blank" rel="noopener noreferrer">GitHub</a>.
+</p>
+
 </section>
 
 <section id="projects">
+
 <h2>Projects</h2>
+
 <div class="grid">
+
 <article class="card">
+
 <div class="status">Completed</div>
+
 <h3>Document Q&amp;A with retrieval evaluation</h3>
-<p>A RAG app that answers questions from a document set and measures how often the answers are grounded in the source.</p>
-<ul class="tags"><li>LangChain</li><li>FAISS</li><li>FastAPI</li><li>Evaluation</li></ul>
+
+<p>
+A RAG app that answers questions from a document set and measures how often the answers are grounded in the source.
+</p>
+
+<ul class="tags">
+<li>LangChain</li>
+<li>FAISS</li>
+<li>FastAPI</li>
+<li>Evaluation</li>
+</ul>
+
 </article>
+
 <article class="card">
+
 <div class="status">Completed</div>
+
 <h3>Agent workflow with guardrails</h3>
-<p>A multi-step agent that processes documents, uses tools, and handles failures safely, with tracing on each step.</p>
-<ul class="tags"><li>LangGraph</li><li>Tool calling</li><li>Tracing</li></ul>
+
+<p>
+A multi-step agent that processes documents, uses tools, and handles failures safely, with tracing on each step.
+</p>
+
+<ul class="tags">
+<li>LangGraph</li>
+<li>Tool calling</li>
+<li>Tracing</li>
+</ul>
+
 </article>
+
 <article class="card">
+
 <div class="status">Completed</div>
+
 <h3>LoRA fine-tuning vs. prompting</h3>
-<p>Compares a fine-tuned small model against prompting on one task, reporting quality, latency, and cost.</p>
-<ul class="tags"><li>Hugging Face</li><li>PEFT / LoRA</li><li>PyTorch</li></ul>
+
+<p>
+Compares a fine-tuned small model against prompting on one task, reporting quality, latency, and cost.
+</p>
+
+<ul class="tags">
+<li>Hugging Face</li>
+<li>PEFT / LoRA</li>
+<li>PyTorch</li>
+</ul>
+
 </article>
+
 <article class="card">
+
 <div class="status">Completed</div>
+
 <h3>LLM serving and monitoring</h3>
-<p>A containerized model service with CI/CD, load-test results, and drift monitoring.</p>
-<ul class="tags"><li>Docker</li><li>Kubernetes</li><li>MLflow</li><li>CI/CD</li></ul>
+
+<p>
+A containerized model service with CI/CD, load-test results, and drift monitoring.
+</p>
+
+<ul class="tags">
+<li>Docker</li>
+<li>Kubernetes</li>
+<li>MLflow</li>
+<li>CI/CD</li>
+</ul>
+
 </article>
+
 </div>
+
 </section>
 
 <section id="experience">
+
 <h2>Experience</h2>
-<div class="job"><div class="when">Sep 2024 to present</div><div><h3>Sr. AI/ML Engineer, Johnson &amp; Johnson</h3><p>Builds RAG and generative AI applications, semantic search, multimodal models, and LoRA fine-tuned models. Sets up MLOps, evaluation, and model governance on AWS.</p></div></div>
-<div class="job"><div class="when">Mar 2022 to Aug 2024</div><div><h3>ML Engineer, Northern Trust</h3><p>Delivered ML and generative AI services on Azure and AWS, with streaming pipelines (Kafka, Spark), NLP models, drift detection, and automated retraining.</p></div></div>
-<div class="job"><div class="when">Mar 2020 to Aug 2021</div><div><h3>Data Scientist, Providence India</h3><p>Built NLP, deep learning, forecasting, and customer segmentation models, plus Power BI dashboards for leadership.</p></div></div>
-<div class="job"><div class="when">Jan 2018 to Feb 2020</div><div><h3>Jr. Data Scientist, Quantium India</h3><p>Built predictive models and Spark data pipelines, and ran A/B tests that guided business decisions.</p></div></div>
+
+<div class="job">
+<div class="when">Sep 2024 to present</div>
+<div>
+<h3>Sr. AI/ML Engineer, Johnson &amp; Johnson</h3>
+<p>
+Builds RAG and generative AI applications, semantic search, multimodal models, and LoRA fine-tuned models. Sets up MLOps, evaluation, and model governance on AWS.
+</p>
+</div>
+</div>
+
+<div class="job">
+<div class="when">Mar 2022 to Aug 2024</div>
+<div>
+<h3>ML Engineer, Northern Trust</h3>
+<p>
+Delivered ML and generative AI services on Azure and AWS, with streaming pipelines (Kafka, Spark), NLP models, drift detection, and automated retraining.
+</p>
+</div>
+</div>
+
+<div class="job">
+<div class="when">Mar 2020 to Aug 2021</div>
+<div>
+<h3>Data Scientist, Providence India</h3>
+<p>
+Built NLP, deep learning, forecasting, and customer segmentation models, plus Power BI dashboards for leadership.
+</p>
+</div>
+</div>
+
+<div class="job">
+<div class="when">Jan 2018 to Feb 2020</div>
+<div>
+<h3>Jr. Data Scientist, Quantium India</h3>
+<p>
+Built predictive models and Spark data pipelines, and ran A/B tests that guided business decisions.
+</p>
+</div>
+</div>
+
 </section>
 
 <section id="skills">
+
 <h2>Skills</h2>
+
 <dl>
-<dt>Generative AI</dt><dd>LLMs (GPT-4, Claude, LLaMA), RAG, LangChain, prompt orchestration, LoRA, LLM evaluation</dd>
-<dt>Machine learning</dt><dd>PyTorch, TensorFlow, Hugging Face, XGBoost, LightGBM, NLP, computer vision (CLIP, ViT)</dd>
-<dt>Data engineering</dt><dd>Python, SQL, PySpark, Kafka, Airflow, Hadoop</dd>
-<dt>Cloud and MLOps</dt><dd>AWS (SageMaker, EC2, S3, Lambda, ECS, EKS), Azure, GCP, MLflow, Docker, Kubernetes, CI/CD</dd>
-<dt>Serving</dt><dd>FastAPI, REST APIs, real-time and batch inference, vector databases (Pinecone, FAISS, Weaviate, OpenSearch)</dd>
-<dt>Responsible AI</dt><dd>Model governance, auditability, drift detection, safety testing</dd>
+
+<dt>Generative AI</dt>
+<dd>LLMs (GPT-4, Claude, LLaMA), RAG, LangChain, prompt orchestration, LoRA, LLM evaluation</dd>
+
+<dt>Machine learning</dt>
+<dd>PyTorch, TensorFlow, Hugging Face, XGBoost, LightGBM, NLP, computer vision (CLIP, ViT)</dd>
+
+<dt>Data engineering</dt>
+<dd>Python, SQL, PySpark, Kafka, Airflow, Hadoop</dd>
+
+<dt>Cloud and MLOps</dt>
+<dd>AWS (SageMaker, EC2, S3, Lambda, ECS, EKS), Azure, GCP, MLflow, Docker, Kubernetes, CI/CD</dd>
+
+<dt>Serving</dt>
+<dd>FastAPI, REST APIs, real-time and batch inference, vector databases (Pinecone, FAISS, Weaviate, OpenSearch)</dd>
+
+<dt>Responsible AI</dt>
+<dd>Model governance, auditability, drift detection, safety testing</dd>
+
 </dl>
+
 </section>
 
 <section id="education">
+
 <h2>Education and certification</h2>
+
 <div class="grid">
-<div class="card"><h3>Master’s in Computer and Information Science</h3><p>Lewis University, Illinois</p></div>
-<div class="card"><h3>B.Tech in Computer Science and Engineering</h3><p>Krishna University, India</p></div>
-<div class="card"><h3>AWS Certified Solutions Architect, Associate</h3><p>SAA-C03</p></div>
+
+<div class="card">
+<h3>Master’s in Computer and Information Science</h3>
+<p>Lewis University, Illinois</p>
 </div>
+
+<div class="card">
+<h3>B.Tech in Computer Science and Engineering</h3>
+<p>Krishna University, India</p>
+</div>
+
+<div class="card">
+<h3>AWS Certified Solutions Architect, Associate</h3>
+<p>SAA-C03</p>
+</div>
+
+</div>
+
 </section>
+
 </div>
 
 <footer>
+
 <div class="wrap">
-<strong>Let’s talk.</strong> I’m open to AI/ML and generative AI engineering roles.
+
+<strong>Let’s talk.</strong>
+I’m open to AI/ML and generative AI engineering roles.
+
 <div class="links">
-<a class="btn primary" href="mailto:pavandurga.dev9@gmail.com">pavandurga.dev9@gmail.com</a>
-<a class="btn ghost" href="https://github.com/DurgapavanK" rel="noopener">github.com/DurgapavanK</a>
-  <a class="btn ghost" href="https://www.linkedin.com/in/pavankalyany" rel="noopener">linkedin.com/Pavan kalyan Y</a>
+
+<a class="btn primary" href="mailto:pavandurga.dev9@gmail.com">
+pavandurga.dev9@gmail.com
+</a>
+
+<a class="btn ghost" href="https://github.com/DurgapavanK" target="_blank" rel="noopener noreferrer">
+GitHub
+</a>
+
+<a class="btn ghost" href="https://www.linkedin.com/in/pavankalyany" target="_blank" rel="noopener noreferrer">
+LinkedIn
+</a>
+
 </div>
+
 </div>
+
 </footer>
+
 </body>
 </html>
